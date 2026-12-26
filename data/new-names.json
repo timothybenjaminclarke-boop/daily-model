@@ -5,11 +5,6 @@
     "mentions": 27
   },
   {
-    "name": "Astra",
-    "stories": 6,
-    "mentions": 13
-  },
-  {
     "name": "Glimmer",
     "stories": 5,
     "mentions": 23
@@ -18,6 +13,11 @@
     "name": "Dec",
     "stories": 5,
     "mentions": 15
+  },
+  {
+    "name": "Astra",
+    "stories": 5,
+    "mentions": 12
   },
   {
     "name": "Pareto",
@@ -51,11 +51,6 @@
   },
   {
     "name": "Intelligence Index",
-    "stories": 4,
-    "mentions": 4
-  },
-  {
-    "name": "Jensen Huang",
     "stories": 4,
     "mentions": 4
   },
@@ -155,11 +150,6 @@
     "mentions": 5
   },
   {
-    "name": "United States",
-    "stories": 3,
-    "mentions": 5
-  },
-  {
     "name": "AINews",
     "stories": 3,
     "mentions": 4
@@ -245,6 +235,11 @@
     "mentions": 3
   },
   {
+    "name": "Jensen Huang",
+    "stories": 3,
+    "mentions": 3
+  },
+  {
     "name": "MachineLearning",
     "stories": 3,
     "mentions": 3
@@ -296,6 +291,11 @@
   },
   {
     "name": "Vals AI",
+    "stories": 3,
+    "mentions": 3
+  },
+  {
+    "name": "WebGL",
     "stories": 3,
     "mentions": 3
   }

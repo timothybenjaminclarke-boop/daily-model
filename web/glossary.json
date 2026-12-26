@@ -711,6 +711,13 @@
     "checked": "2026-12-24"
   },
   {
+    "name": "MLX",
+    "kind": "product",
+    "finds": ["MLX", "MLX LM"],
+    "explains": "Apple's open-source toolkit for running and training machine-learning models on Apple chips. It is built to use the memory the processor and graphics chip share.",
+    "checked": "2026-12-26"
+  },
+  {
     "name": "Moonshot AI",
     "kind": "company",
     "finds": ["Moonshot AI"],

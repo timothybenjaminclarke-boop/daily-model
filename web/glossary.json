@@ -71,6 +71,13 @@
     "checked": "2026-12-24"
   },
   {
+    "name": "AlphaFold",
+    "kind": "product",
+    "finds": ["AlphaFold", "AlphaFold 2", "AlphaFold 3"],
+    "explains": "DeepMind's AI system that predicts a protein's 3D shape from its amino acid sequence. It has published predictions for nearly all known proteins.",
+    "checked": "2026-12-26"
+  },
+  {
     "name": "AMD",
     "kind": "company",
     "finds": ["AMD"],
@@ -142,6 +149,17 @@
     "isFamiliar": true,
     "explains": "A standard test used to compare AI models. A high score helps, but models can do well on a test and still disappoint in real work.",
     "checked": "2026-12-24"
+  },
+  {
+    "name": "BFCL",
+    "kind": "term",
+    "finds": [
+      "BFCL",
+      "Berkeley Function Calling Leaderboard",
+      "Berkeley Function-Calling Leaderboard"
+    ],
+    "explains": "A public test from UC Berkeley of how well AI models call tools and software functions. It checks that they pick the right one, fill in its details, and skip calls when none fit.",
+    "checked": "2026-12-26"
   },
   {
     "name": "Blackwell",
@@ -683,6 +701,13 @@
     "checked": "2026-12-24"
   },
   {
+    "name": "MLX",
+    "kind": "product",
+    "finds": ["MLX", "MLX LM"],
+    "explains": "Apple's open-source toolkit for running and training machine-learning models on Apple chips. It is built to use the memory the processor and graphics chip share.",
+    "checked": "2026-12-26"
+  },
+  {
     "name": "Moonshot AI",
     "kind": "company",
     "finds": ["Moonshot AI"],
@@ -754,6 +779,13 @@
     "finds": ["OpenCode"],
     "explains": "A free coding agent that works with models from many different companies.",
     "checked": "2026-12-24"
+  },
+  {
+    "name": "OpenHands",
+    "kind": "product",
+    "finds": ["OpenHands", "OpenDevin"],
+    "explains": "An open-source platform for AI agents that write code, run commands and browse the web like a software developer. It was formerly called OpenDevin.",
+    "checked": "2026-12-26"
   },
   {
     "name": "OpenRouter",
